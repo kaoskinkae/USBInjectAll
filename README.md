@@ -1,8 +1,20 @@
 # USBInjectAll
-USBInjectAll.kext
-In 10.11+ Apple has changed significantly the way the USB drivers work. In the absense of a port injector, the drivers use ACPI to obtain information about which ports are active. Often, this information is wrong. Instead of correcting the DSDT, a port injector can be used (just as Apple did for their own computers). But in order to create such an injector, you must first determine which ports are actually being used. And to do that you need to inject all ports so you can test all ports on the computer to determine which ones correspond to each available port address. You can't test a port that is disabled...
 
-## That's where this kext comes in.
+USBInjectAll exposes candidate USB ports so you can determine which ones your hardware uses. This guide preserves the original OS X 10.11-era workflow and later controller notes.
+
+## Before you begin
+
+- Identify your controller by PCI ID. A chipset family alone may cover multiple IDs.
+- Keep a bootable EFI backup. Record USB 2 and USB 3 results separately for each physical socket.
+- Treat injection as a discovery step. Verify the final map with the temporary injector removed.
+
+Jump to [downloads](#downloads), [Clover](#clover) or [OpenCore](#opencore).
+
+## How port discovery works
+
+In 10.11+ Apple has changed significantly the way the USB drivers work. In the absence of a port injector, the drivers use ACPI to obtain information about which ports are active. Often, this information is wrong. Instead of correcting the DSDT, a port injector can be used (just as Apple did for their own computers). But in order to create such an injector, you must first determine which ports are actually being used. And to do that you need to inject all ports so you can test all ports on the computer to determine which ones correspond to each available port address. You can't test a port that is disabled...
+
+## What the injector changes
 
 This kext attempts to inject all ports for each controller, and for hubs as well. You can use this kext (temporarily) to enable all ports so you can determine which ports really need to be in the final injector. Only the (potential) hub on EH01.PRT1 and EH02.PRT1 are injected. Other hubs would require modifications. So far, I haven't seen internal hubs connected to other ports. The kext automatically determines the ports (and their addresses) based on the specifc USB controller chipsets.
 
@@ -139,7 +151,7 @@ Install the kext with your Bootloader in use, such as Clover or Open Core.
 EFI/Clover/kexts/Other
 Reboot !
 
-## Open Core
+## OpenCore
 
 EFI/OC/Kexts
 Make sure to also add USBInjectAll.kext entry into config.plist /Kernel/Add/ like other kexts accordingly.
