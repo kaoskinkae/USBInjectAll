@@ -1,5 +1,9 @@
 # USBInjectAll
 
+> **Original work and credits**
+>
+> **[RehabMan](https://github.com/RehabMan/OS-X-USB-Inject-All)** created USBInjectAll. The bundled extension retains his 2015 copyright notice. The Tahoe release also credits **CorpNewt**. **daliansky** maintains the [project archive](https://github.com/daliansky/OS-X-USB-Inject-All) referenced below. See the [license text](./License).
+
 USBInjectAll exposes candidate USB ports so you can determine which ones your hardware uses. This guide preserves the original OS X 10.11-era workflow and later controller notes.
 
 ## Kext history
@@ -198,3 +202,5 @@ X99-series chipset XHC controller, 8086:8d31
 600-series chipset XHC controller, 8086:7ae0 or 51ed:8086
 700-series chipset XHC controller, 8086:7a60
 800-series chipset XHC controller, 8086:7exx
+
+[Verify the ZIP checksum](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md#usbinjectall) · [Creator directory](https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md)
