@@ -2,7 +2,7 @@
 
 > **Original work and credits**
 >
-> **[RehabMan](https://github.com/RehabMan/OS-X-USB-Inject-All)** created USBInjectAll. The bundled extension retains his 2015 copyright notice. The Tahoe release also credits **CorpNewt**. **daliansky** maintains the [project archive](https://github.com/daliansky/OS-X-USB-Inject-All) referenced below. See the [license text](./License).
+> **[RehabMan](https://github.com/RehabMan/OS-X-USB-Inject-All)** created USBInjectAll. The bundled extension retains his 2015 copyright notice. The Tahoe release also credits **CorpNewt**. **[Sniki](https://github.com/Sniki/OS-X-USB-Inject-All/releases/tag/v0.7.5)** published the matching 0.7.5 release build. **daliansky** maintains the [project archive](https://github.com/daliansky/OS-X-USB-Inject-All) referenced below. See the [license text](./License).
 
 [![version · 1.0.0](https://img.shields.io/badge/version-1.0.0-166b72?style=flat)](https://github.com/kaoskinkae/USBInjectAll/releases) [![GitHub release downloads](https://img.shields.io/github/downloads/kaoskinkae/USBInjectAll/total?label=downloads&color=385878)](https://github.com/kaoskinkae/USBInjectAll/releases)
 
@@ -29,6 +29,20 @@ The **v1.0.0** archive contains two bundles inside an outer folder also named `U
 - [USBInjectAll.kext.zip (v0.8.0)](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.8.0) uses the earlier archive name.
 
 The installation notes below describe older builds. Check the actual bundle name after extraction and match it in OpenCore.
+
+## USBInjectAll source matches
+
+For each version below, the executable, `Info.plist` and `CodeResources` have matching SHA-256 hashes in both packages. For Sniki, the match is the **Release** build. The Debug executable differs. The linked C++ files retain **RehabMan’s** copyright and specify GPL version 2 or later.
+
+| Version | Matching upstream package | Tagged source | License header |
+| --- | --- | --- | --- |
+| 0.7.5 | [Sniki release](https://github.com/Sniki/OS-X-USB-Inject-All/releases/tag/v0.7.5) | [Source tree](https://github.com/Sniki/OS-X-USB-Inject-All/tree/v0.7.5) | [USBInjectAll.cpp](https://github.com/Sniki/OS-X-USB-Inject-All/blob/v0.7.5/USBInjectAll/USBInjectAll.cpp) |
+| 0.7.6 | [daliansky release](https://github.com/daliansky/OS-X-USB-Inject-All/releases/tag/v0.7.6) | [Source tree](https://github.com/daliansky/OS-X-USB-Inject-All/tree/v0.7.6) | [USBInjectAll.cpp](https://github.com/daliansky/OS-X-USB-Inject-All/blob/v0.7.6/USBInjectAll/USBInjectAll.cpp) |
+| 0.7.7 | [daliansky release](https://github.com/daliansky/OS-X-USB-Inject-All/releases/tag/v0.7.7) | [Source tree](https://github.com/daliansky/OS-X-USB-Inject-All/tree/v0.7.7) | [USBInjectAll.cpp](https://github.com/daliansky/OS-X-USB-Inject-All/blob/v0.7.7/USBInjectAll/USBInjectAll.cpp) |
+| 0.7.8 | [daliansky release](https://github.com/daliansky/OS-X-USB-Inject-All/releases/tag/v0.7.8) | [Source tree](https://github.com/daliansky/OS-X-USB-Inject-All/tree/v0.7.8) | [USBInjectAll.cpp](https://github.com/daliansky/OS-X-USB-Inject-All/blob/v0.7.8/USBInjectAll/USBInjectAll.cpp) |
+| 0.8.0 | [daliansky release](https://github.com/daliansky/OS-X-USB-Inject-All/releases/tag/v0.8.0) | [Source tree](https://github.com/daliansky/OS-X-USB-Inject-All/tree/v0.8.0) | [USBInjectAll.cpp](https://github.com/daliansky/OS-X-USB-Inject-All/blob/v0.8.0/USBInjectAll/USBInjectAll.cpp) |
+
+The comparisons establish matching packaged files. No reproducible build was performed. For **1.0.0**, the precise source revision for the Tahoe package and its companion `XHCI-unsupported.kext` remains unverified.
 
 ## Before you begin
 
