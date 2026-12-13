@@ -4,6 +4,8 @@
 >
 > **[RehabMan](https://github.com/RehabMan/OS-X-USB-Inject-All)** created USBInjectAll. The bundled extension retains his 2015 copyright notice. The Tahoe release also credits **CorpNewt**. **daliansky** maintains the [project archive](https://github.com/daliansky/OS-X-USB-Inject-All) referenced below. See the [license text](./License).
 
+[![version · 1.0.0](https://img.shields.io/badge/version-1.0.0-166b72?style=flat)](https://github.com/kaoskinkae/USBInjectAll/releases) [![GitHub release downloads](https://img.shields.io/github/downloads/kaoskinkae/USBInjectAll/total?label=downloads&color=385878)](https://github.com/kaoskinkae/USBInjectAll/releases)
+
 USBInjectAll exposes candidate USB ports so you can determine which ones your hardware uses. This guide preserves the original OS X 10.11-era workflow and later controller notes.
 
 ## Kext history
