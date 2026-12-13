@@ -2,6 +2,21 @@
 
 USBInjectAll exposes candidate USB ports so you can determine which ones your hardware uses. This guide preserves the original OS X 10.11-era workflow and later controller notes.
 
+## Kext history
+
+Oldest to newest. The file date is the modification date of the main kext’s `Info.plist` inside the ZIP. It may differ from the original build date. Upload dates use UTC.
+
+| File date | Kext version | Release | ZIP download | Uploaded |
+| --- | --- | --- | --- | --- |
+| 2020-03-22 | 0.7.5 | [v0.7.5](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.5) | [USBInjectAll.kext.zip](https://github.com/kaoskinkae/USBInjectAll/releases/download/v0.7.5/USBInjectAll.kext.zip) | 2025-05-17 |
+| 2021-01-13 | 0.7.6 | [v0.7.6](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.6) | [USBInjectAll.zip](https://github.com/kaoskinkae/USBInjectAll/releases/download/v0.7.6/USBInjectAll.zip) | 2025-05-17 |
+| 2021-02-19 | 0.7.7 | [v0.7.7](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.7) | [USBInjectAll.kext.zip](https://github.com/kaoskinkae/USBInjectAll/releases/download/v0.7.7/USBInjectAll.kext.zip) | 2025-05-17 |
+| 2021-11-12 | 0.7.8 | [v0.7.8](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.8) | [USBInjectAll.kext.zip](https://github.com/kaoskinkae/USBInjectAll/releases/download/v0.7.8/USBInjectAll.kext.zip) | 2025-05-17 |
+| 2023-03-14 | 0.8.0 | [v0.8.0](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.8.0) | [USBInjectAll.kext.zip](https://github.com/kaoskinkae/USBInjectAll/releases/download/v0.8.0/USBInjectAll.kext.zip) | 2025-05-17 |
+| 2025-06-17 | 1.0 | [v1.0.0](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v1.0.0) | [USBInjectAll2.kext.zip](https://github.com/kaoskinkae/USBInjectAll/releases/download/v1.0.0/USBInjectAll2.kext.zip) | 2025-06-18 |
+
+The **v1.0.0** archive contains two bundles inside an outer folder also named `USBInjectAll.kext`. The inner `USBInjectAll.kext` reports version **1.0**. Its companion `XHCI-unsupported.kext` also reports **1.0**, with an `Info.plist` dated 2025-04-28. Check which bundle your controller needs before copying files.
+
 ## Choose a release
 
 - [USBInjectAll2.kext.zip (v1.0.0)](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v1.0.0) is the Tahoe release credited to RehabMan and CorpNewt.
