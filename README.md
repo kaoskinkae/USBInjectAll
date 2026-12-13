@@ -23,6 +23,12 @@ Oldest to newest. The file date is the modification date of the main kext’s `I
 
 The **v1.0.0** archive contains two bundles inside an outer folder also named `USBInjectAll.kext`. The inner `USBInjectAll.kext` reports version **1.0**. Its companion `XHCI-unsupported.kext` also reports **1.0**, with an `Info.plist` dated 2025-04-28. Check which bundle your controller needs before copying files.
 
+## Other upstream releases
+
+**[daliansky · v0.8.1](https://github.com/daliansky/OS-X-USB-Inject-All/releases/tag/v0.8.1)** · December 4, 2024 · [Tagged source](https://github.com/daliansky/OS-X-USB-Inject-All/tree/v0.8.1)
+
+This historical release adds 800-series XHC controller support (`8086:7exx`) according to daliansky’s notes. Select `USBInjectAll_v0.8.1.zip` for the injector. The separately listed `XHCI-unsupported.zip` contains a different extension, version 0.9.2. The injector executable differs from the one in this repository’s later v1.0.0 archive.
+
 ## Choose a release
 
 - [USBInjectAll2.kext.zip (v1.0.0)](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v1.0.0) is the Tahoe release credited to RehabMan and CorpNewt.
