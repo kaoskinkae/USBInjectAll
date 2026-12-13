@@ -2,6 +2,13 @@
 
 USBInjectAll exposes candidate USB ports so you can determine which ones your hardware uses. This guide preserves the original OS X 10.11-era workflow and later controller notes.
 
+## Choose a release
+
+- [USBInjectAll2.kext.zip (v1.0.0)](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v1.0.0) is the Tahoe release credited to RehabMan and CorpNewt.
+- [USBInjectAll.kext.zip (v0.8.0)](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.8.0) uses the earlier archive name.
+
+The installation notes below describe older builds. Check the actual bundle name after extraction and match it in OpenCore.
+
 ## Before you begin
 
 - Identify your controller by PCI ID. A chipset family alone may cover multiple IDs.
@@ -132,12 +139,12 @@ An example is also provided in SSDT-UIAC.dsl. All of the data injected for each 
 The SSDT-UIAC-ALL.dsl contains the same data present in the Info.plist. Using it would result in a net zero change. You can use it as a template to establish your own custom SSDT for the specific USB configuration on your computer. Delete ports you do not need. Or change UsbConnector or portType to match your own USB hardware configuration. All XHC identifiers (vendor_device) are included, so you should probably start by eliminating the configurations that don't apply to your XHC device, leaving only the configuration for your device. You can see your device-id in ioreg under the XHC node (vendor-id and device-id).
 
 ## Feedback
-Please use this thread at tmx for futher details and feedback.
+Please use this thread at tmx for further details and feedback.
 
 http://www.tonymacx86.com/el-capitan-laptop-support/173616-guide-10-11-usb-changes-solutions.html
 
-## Downloads:
-Downloads are available on the "Release" tab
+## Downloads
+
 
 The best way to download the config_patches.plist and other repo files is to download the project ZIP:
 
@@ -158,7 +165,7 @@ Make sure to also add USBInjectAll.kext entry into config.plist /Kernel/Add/ lik
 
 Reboot !
 
-Note: This kext assumes you already renamed EHC1->EH01 and EHC2->EH02. It also assumes your XHCI controller is named XHC or XHCI (not renamed to XHC1). These names EH01/EH02/XHC are best to avoid conflicts with built-in port injectors for Apple computers. Refer to config_patches.plist in this repo for the patches required (config_patches.plist/ACPI/DSDT/Patches).
+Note: This kext assumes you already renamed EHC1->EH01 and EHC2->EH02. It also assumes your XHCI controller is named XHC or XHCI (not renamed to XHC1). These names EH01/EH02/XHC are best to avoid conflicts with built-in port injectors for Apple computers. Refer to config_patches.plist in the upstream project ZIP for the patches required (config_patches.plist/ACPI/DSDT/Patches).
 
 If you have a 9-series chipset XHC controller, 8086:8cb1, install XHCI-9-series.kext from the project as well. The USB3 drivers will not load without this injector kext. Update: As of 10.11.1, this injector is no longer needed as direct support was added. If you need it, go back in history: https://github.com/RehabMan/OS-X-USB-Inject-All/tree/706fea51222eb73343d347db10cf48500333a7bd
 
