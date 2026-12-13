@@ -8,6 +8,12 @@
 
 USBInjectAll exposes candidate USB ports so you can determine which ones your hardware uses. This guide preserves the original OS X 10.11-era workflow and later controller notes.
 
+## Upstream releases · 2026-12-13
+
+[USBToolBox/kext 1.2.0](https://github.com/USBToolBox/kext/releases/tag/1.2.0) is a separate USB mapping project. Its version number is independent of USBInjectAll. The original controller notes below apply to USBInjectAll only.
+
+[Verified package names, authors and checksums](https://github.com/kaoskinkae/kaoskinkae/blob/main/KEXTS.md)
+
 ## Kext history
 
 Oldest to newest. The file date is the modification date of the main kext’s `Info.plist` inside the ZIP. It may differ from the original build date. Upload dates use UTC.
