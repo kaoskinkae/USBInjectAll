@@ -16,16 +16,18 @@ USBInjectAll exposes candidate USB ports so you can determine which ones your ha
 
 ## Kext history
 
-Oldest to newest. The file date is the modification date of the main kext’s `Info.plist` inside the ZIP. It may differ from the original build date. Upload dates use UTC.
+**[Download USBInjectAll-1.0.0-RELEASE.zip](https://github.com/kaoskinkae/USBInjectAll/releases/download/v1.0.0/USBInjectAll-1.0.0-RELEASE.zip)** · Latest in this archive · [SHA-256](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md#usbinjectall)
 
-| File date | Kext version | Release | ZIP download | Uploaded |
+| Release | Kext version | File date | Uploaded (UTC) | Download |
 | --- | --- | --- | --- | --- |
-| 2020-03-22 | 0.7.5 | [v0.7.5](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.5) | [USBInjectAll.kext.zip](https://github.com/kaoskinkae/USBInjectAll/releases/download/v0.7.5/USBInjectAll.kext.zip) | 2025-05-17 |
-| 2021-01-13 | 0.7.6 | [v0.7.6](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.6) | [USBInjectAll.zip](https://github.com/kaoskinkae/USBInjectAll/releases/download/v0.7.6/USBInjectAll.zip) | 2025-05-17 |
-| 2021-02-19 | 0.7.7 | [v0.7.7](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.7) | [USBInjectAll.kext.zip](https://github.com/kaoskinkae/USBInjectAll/releases/download/v0.7.7/USBInjectAll.kext.zip) | 2025-05-17 |
-| 2021-11-12 | 0.7.8 | [v0.7.8](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.8) | [USBInjectAll.kext.zip](https://github.com/kaoskinkae/USBInjectAll/releases/download/v0.7.8/USBInjectAll.kext.zip) | 2025-05-17 |
-| 2023-03-14 | 0.8.0 | [v0.8.0](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.8.0) | [USBInjectAll.kext.zip](https://github.com/kaoskinkae/USBInjectAll/releases/download/v0.8.0/USBInjectAll.kext.zip) | 2025-05-17 |
-| 2025-06-17 | 1.0 | [v1.0.0](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v1.0.0) | [USBInjectAll2.kext.zip](https://github.com/kaoskinkae/USBInjectAll/releases/download/v1.0.0/USBInjectAll2.kext.zip) | 2025-06-18 |
+| [v1.0.0](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v1.0.0) | 1.0 | 2025-06-17 | 2025-06-18 | [ZIP ↓](https://github.com/kaoskinkae/USBInjectAll/releases/download/v1.0.0/USBInjectAll-1.0.0-RELEASE.zip) |
+| [v0.8.0](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.8.0) | 0.8.0 | 2023-03-14 | 2025-05-17 | [ZIP ↓](https://github.com/kaoskinkae/USBInjectAll/releases/download/v0.8.0/USBInjectAll-0.8.0-RELEASE.zip) |
+| [v0.7.8](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.8) | 0.7.8 | 2021-11-12 | 2025-05-17 | [ZIP ↓](https://github.com/kaoskinkae/USBInjectAll/releases/download/v0.7.8/USBInjectAll-0.7.8-RELEASE.zip) |
+| [v0.7.7](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.7) | 0.7.7 | 2021-02-19 | 2025-05-17 | [ZIP ↓](https://github.com/kaoskinkae/USBInjectAll/releases/download/v0.7.7/USBInjectAll-0.7.7-RELEASE.zip) |
+| [v0.7.6](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.6) | 0.7.6 | 2021-01-13 | 2025-05-17 | [ZIP ↓](https://github.com/kaoskinkae/USBInjectAll/releases/download/v0.7.6/USBInjectAll-0.7.6-RELEASE.zip) |
+| [v0.7.5](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.5) | 0.7.5 | 2020-03-22 | 2025-05-17 | [ZIP ↓](https://github.com/kaoskinkae/USBInjectAll/releases/download/v0.7.5/USBInjectAll-0.7.5-RELEASE.zip) |
+
+<sub>File dates come from the main kext’s `Info.plist` modification time. The ZIP name follows the release tag. The version inside the kext may differ.</sub>
 
 The **v1.0.0** archive contains two bundles inside an outer folder also named `USBInjectAll.kext`. The inner `USBInjectAll.kext` reports version **1.0**. Its companion `XHCI-unsupported.kext` also reports **1.0**, with an `Info.plist` dated 2025-04-28. Check which bundle your controller needs before copying files.
 
@@ -37,8 +39,8 @@ This historical release adds 800-series XHC controller support (`8086:7exx`) acc
 
 ## Choose a release
 
-- [USBInjectAll2.kext.zip (v1.0.0)](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v1.0.0) is the Tahoe release credited to RehabMan and CorpNewt.
-- [USBInjectAll.kext.zip (v0.8.0)](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.8.0) uses the earlier archive name.
+- [USBInjectAll-1.0.0-RELEASE.zip](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v1.0.0) is the Tahoe release credited to RehabMan and CorpNewt.
+- [USBInjectAll-0.8.0-RELEASE.zip](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.8.0) is the previous version in this collection.
 
 The installation notes below describe older builds. Check the actual bundle name after extraction and match it in OpenCore.
 
